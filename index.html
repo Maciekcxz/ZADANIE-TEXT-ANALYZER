@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>textArea</title>
+    <link href ="style.css" rel="stylesheet">
+</head>
+
+
+
+<body>
+    <textarea cols="50" rows="10" placeholder="Tutaj wpisz tekst do analizy..." id="user-input"></textarea>
+    <br>
+    <button onclick="analyzeText()">Analizuj</button>
+
+    <p>liczba słów: <span id="count-words"></span></p>
+    <p>liczba znaków: <span id="count-signs-with-spaces"></span></p>
+    <p>liczba znaków bez spacji: <span id="count-signs-without-spaces"></span></p>
+    <p>Czas czytania: <span id="read-time"></span></p>
+    <script src="script.js"></script>
+</body>
+
+</html>
